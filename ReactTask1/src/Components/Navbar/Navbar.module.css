@@ -1,0 +1,47 @@
+.navbarContainer{
+  background-color: rgb(63, 16, 66);
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  margin-top: 0;
+}
+.linkContainer ul{
+  list-style: none;
+  text-decoration: none;
+  display: flex;
+  gap: 30px;
+}
+.linkContainer ul a{
+  text-decoration: none;
+  
+}
+.linkContainer ul li{
+  display: inline;
+  font-size: 20px;
+  margin-top: 15px;
+ 
+  
+}
+
+.servicesContainer button{
+  border-radius: 20px;
+  height: 40px;
+  width: 300px;
+  font-size: 25px;
+  background-color: rgb(184, 227, 184);
+}
+.servicesContainer{
+  margin-right: 50px;
+  margin-top: 20px;
+}
+.active{
+  color:yellow;
+  font-size: 25px;
+}
+.link{
+  color: white;
+  font-size: 25px;
+}
+#logo{
+  margin-left: 30px;
+}
